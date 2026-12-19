@@ -5,6 +5,7 @@
 **Instant temporary email Chrome Extension** — open it and a disposable email address is generated for you. No sign-up, no setup. Real mail arrives in the inbox, and verification codes are detected and highlighted with one-click copy.
 
 By **AL Samiul Himel** · https://alsamiulhimel.tech
+**Website:** https://himeltemppro.xyz — use HIMEL TEMP PRO in your browser, no extension needed.
 
 ## Screenshots
 

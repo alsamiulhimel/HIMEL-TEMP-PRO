@@ -7,6 +7,8 @@
 By **AL Samiul Himel** · https://alsamiulhimel.tech
 **Website:** https://himeltemppro.xyz — use HIMEL TEMP PRO in your browser, no extension needed.
 
+Official  temp-email  website:  https://himeltemppro.xyz.  Temp  email  addresses  now  work  on  @himeltemppro.xyz  as  well  as  @alsamiulhimel.tech.  Main  website:  https://alsamiulhimel.tech.
+
 ## Screenshots
 
 | Popup | Dashboard | Inbox |
